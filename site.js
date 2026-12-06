@@ -6,7 +6,7 @@
     // photo: file next to index.html — if it's missing, the chess-glyph fallback card shows instead
     { verb: 'FOUNDED',  name: 'MINU GUPTA',      role: 'FOUNDER · GUPTA CHESS ACADEMY',              photo: 'coach1.webp', glyph: '\u265B' },
     { verb: 'COACHED',  name: 'ANKIT',           role: 'FOUNDER & HEAD COACH · DISTRICT FINALIST · 10+ YRS', photo: 'coach2.webp', glyph: '\u265A' },
-    { verb: 'TRAINED',  name: 'SANSKAR AGRAWAL', role: 'CO-FOUNDER · RAPID & BLITZ COACH', desc: '1800+ on Chess.com in rapid and blitz. Sanskar helps students sharpen tactics, build clean opening habits and stay calm when the clock runs low.', photo: 'coach3.webp', glyph: '\u265E' },
+    { verb: 'CO-FOUNDED', name: 'SANSKAR AGRAWAL', role: 'CO-FOUNDER · RAPID & BLITZ COACH', desc: '1800+ on Chess.com in rapid and blitz. Sanskar helps students sharpen tactics, build clean opening habits and stay calm when the clock runs low.', photo: 'coach3.webp', glyph: '\u265E' },
     { verb: 'MENTORED', name: 'SATYAM PRAKASH',  role: 'FIDE RATED COACH · 1847',                     photo: 'coach4.webp', glyph: '\u265C' },
     { verb: 'MANAGED',  name: 'SINDHU BEGI',     role: 'BUSINESS COORDINATOR',  photo: 'coach5.webp', glyph: '\u265D' }
   ];
