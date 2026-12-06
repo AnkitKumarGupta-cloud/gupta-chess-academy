@@ -6,7 +6,7 @@
     // photo: file next to index.html — if it's missing, the chess-glyph fallback card shows instead
     { verb: 'FOUNDED',  name: 'MINU GUPTA',      role: 'FOUNDER · GUPTA CHESS ACADEMY',              photo: 'coach1.webp', glyph: '\u265B' },
     { verb: 'COACHED',  name: 'ANKIT',           role: 'FOUNDER & HEAD COACH · DISTRICT FINALIST · 10+ YRS', photo: 'coach2.webp', glyph: '\u265A' },
-    { verb: 'TRAINED',  name: 'SANSKAR AGRAWAL', role: 'CO-FOUNDER · RAPID & BLITZ · 1800+ CHESS.COM',  photo: 'coach3.webp', glyph: '\u265E' },
+    { verb: 'TRAINED',  name: 'SANSKAR AGRAWAL', role: 'CO-FOUNDER · RAPID & BLITZ COACH', desc: '1800+ on Chess.com in rapid and blitz. Sanskar helps students sharpen tactics, build clean opening habits and stay calm when the clock runs low.', photo: 'coach3.webp', glyph: '\u265E' },
     { verb: 'MENTORED', name: 'SATYAM PRAKASH',  role: 'FIDE RATED COACH · 1847',                     photo: 'coach4.webp', glyph: '\u265C' },
     { verb: 'MANAGED',  name: 'SINDHU BEGI',     role: 'BUSINESS COORDINATOR',  photo: 'coach5.webp', glyph: '\u265D' }
   ];
@@ -233,12 +233,13 @@
   if ($('#p-founder')) {
 
   let idx = 0, busy = false;
-  const credEls = ['.coach-photo', '.cred-l', '.cred-r', '.cred-role'].map(s => $(s));
+  const credEls = ['.coach-photo', '.cred-l', '.cred-r', '.cred-role', '.cred-desc'].map(s => $(s));
   function applyCoach(i) {
     const c = COACHES[i];
     $('.cred-verb').textContent = c.verb;
     $('.cred-name').textContent = c.name;
     $('.cred-role').textContent = c.role;
+    const d = $('.cred-desc'); d.textContent = c.desc || ''; d.hidden = !c.desc;
     $('.gal-n').textContent = String(i + 1).padStart(2, '0');
     $('.sr-live').textContent = `${c.name}, ${c.role}`;
     $('.cp-glyph').textContent = c.glyph + '\uFE0E';
