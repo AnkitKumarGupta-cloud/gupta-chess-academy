@@ -278,7 +278,7 @@ svg{display:block}
 .cred-l .by{font-family:var(--serif);font-style:italic;text-transform:none;font-size:.3em;letter-spacing:0;margin-left:.12em;color:var(--red);line-height:1;vertical-align:.12em}
 .cred-r{font-size:clamp(44px,9.6vw,180px)}
 .cred-role{margin-top:16px;color:var(--muted)}
-.cred-desc{max-width:560px;margin:14px auto 0;font-size:15px;line-height:1.6;color:var(--muted);text-transform:none;letter-spacing:0}
+.cred-desc{max-width:640px;margin:18px auto 0;font-size:clamp(15px,1.3vw,20px);line-height:1.6;color:var(--muted);text-transform:none;letter-spacing:0}
 .cred-desc[hidden]{display:none}
 
 .f-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;position:relative;z-index:2}

@@ -4,11 +4,11 @@
      =========================================================== */
   const COACHES = [
     // photo: file next to index.html — if it's missing, the chess-glyph fallback card shows instead
-    { verb: 'FOUNDED',  name: 'MINU GUPTA',      role: 'FOUNDER · GUPTA CHESS ACADEMY',              photo: 'coach1.webp', glyph: '\u265B' },
-    { verb: 'COACHED',  name: 'ANKIT',           role: 'FOUNDER & HEAD COACH · DISTRICT FINALIST · 10+ YRS', photo: 'coach2.webp', glyph: '\u265A' },
+    { verb: 'FOUNDED',  name: 'MINU GUPTA',      role: 'FOUNDER · GUPTA CHESS ACADEMY', desc: 'Founder of Gupta Chess Academy, where curious beginners and serious competitors learn chess in Bangalore, Mughalsarai and online.',              photo: 'coach1.webp', glyph: '\u265B' },
+    { verb: 'COACHED',  name: 'ANKIT',           role: 'FOUNDER & HEAD COACH · DISTRICT FINALIST · 10+ YRS', desc: 'Founder and head coach with 10+ years of coaching. Ankit leads the academy\'s training, taking students from their first move to their first rated tournament.', photo: 'coach2.webp', glyph: '\u265A' },
     { verb: 'CO-FOUNDED', name: 'SANSKAR AGRAWAL', role: 'CO-FOUNDER · RAPID & BLITZ COACH', desc: '1800+ on Chess.com in rapid and blitz. Sanskar helps students sharpen tactics, build clean opening habits and stay calm when the clock runs low.', photo: 'coach3.webp', glyph: '\u265E' },
-    { verb: 'MENTORED', name: 'SATYAM PRAKASH',  role: 'FIDE RATED COACH · 1847',                     photo: 'coach4.webp', glyph: '\u265C' },
-    { verb: 'MANAGED',  name: 'SINDHU BEGI',     role: 'BUSINESS COORDINATOR',  photo: 'coach5.webp', glyph: '\u265D' }
+    { verb: 'MENTORED', name: 'SATYAM PRAKASH',  role: 'FIDE RATED COACH · 1847', desc: 'A FIDE-rated coach (1847) who guides students through openings, tactics and endgames on the path to rated tournament play.',                     photo: 'coach4.webp', glyph: '\u265C' },
+    { verb: 'MANAGED',  name: 'SINDHU BEGI',     role: 'BUSINESS COORDINATOR', desc: 'Business coordinator at the academy, helping families with free trial classes, batch timings and any questions along the way.',  photo: 'coach5.webp', glyph: '\u265D' }
   ];
 
   const root = document.documentElement;
@@ -233,13 +233,13 @@
   if ($('#p-founder')) {
 
   let idx = 0, busy = false;
-  const credEls = ['.coach-photo', '.cred-l', '.cred-r', '.cred-role', '.cred-desc'].map(s => $(s));
+  const credEls = ['.coach-photo', '.cred-l', '.cred-r', '.cred-role', '.cred-desc'].map(s => $(s)).filter(Boolean);
   function applyCoach(i) {
     const c = COACHES[i];
     $('.cred-verb').textContent = c.verb;
     $('.cred-name').textContent = c.name;
     $('.cred-role').textContent = c.role;
-    const d = $('.cred-desc'); d.textContent = c.desc || ''; d.hidden = !c.desc;
+    const d = $('.cred-desc'); if (d) { d.textContent = c.desc || ''; d.hidden = !c.desc; }
     $('.gal-n').textContent = String(i + 1).padStart(2, '0');
     $('.sr-live').textContent = `${c.name}, ${c.role}`;
     $('.cp-glyph').textContent = c.glyph + '\uFE0E';
